@@ -1,0 +1,53 @@
+﻿<Page x:Class="Microsoft.Samples.Kinect.BodyBasics.RecordNew"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Microsoft.Samples.Kinect.BodyBasics"
+      mc:Ignorable="d" d:DesignWidth="800"
+      Title="RecordNew" Width="732" Height="1080">
+
+    <Grid>
+        <Button x:Name="Exit_Button" Click="Exit_Button_Click" Content="Exit" HorizontalAlignment="Left" Margin="603,39,0,0" VerticalAlignment="Top" Height="44" Width="148" Foreground="White" FontSize="20" Background="#FF48426D">
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="50"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="Start" Click="Play_Button_Click" Margin="250,61,0,0" HorizontalAlignment="Left" Width="60" RenderTransformOrigin="4.652,9.625" Height="60" VerticalContentAlignment="Top" Padding="0,0,0,0" VerticalAlignment="Top" FlowDirection="RightToLeft" BorderThickness="0,1,1,1">
+            <StackPanel>
+                <Image Source="/Images/play.png" Width="60" Height="60" />
+            </StackPanel>
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="50"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="Pause" Click="Pause_Button_Click" Margin="350,61,0,0" HorizontalAlignment="Left" Width="60" RenderTransformOrigin="4.652,9.625" Height="60" VerticalContentAlignment="Top" Padding="0,0,0,0" VerticalAlignment="Top" FlowDirection="RightToLeft" BorderThickness="0,1,1,1">
+            <StackPanel>
+                <Image Source="/Images/pause.png" Width="60" Height="60" />
+            </StackPanel>
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="50"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="Restart" Click="Restart_Button_Click" Margin="450,61,0,0" HorizontalAlignment="Left" Width="60" RenderTransformOrigin="4.652,9.625" Height="60" VerticalContentAlignment="Top" Padding="0,0,0,0" VerticalAlignment="Top" FlowDirection="RightToLeft" BorderThickness="0,1,1,1">
+            <StackPanel>
+                <Image Source="/Images/replay.png" Width="60" Height="60" />
+            </StackPanel>
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="50"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <TextBlock Margin = "36,945,0,-695"  
+            HorizontalAlignment = "Left" Foreground="#FF312C51" FontSize="36" ><Run Language="en-ca" Text="Bicep Curl"/><LineBreak/><Run Language="en-ca" Text="rep count: 2"/><LineBreak/><Run/></TextBlock>
+    </Grid>
+
+
+</Page>

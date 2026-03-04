@@ -1,0 +1,78 @@
+﻿<Page x:Class="SmartWorkoutAssistant.LoginPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SmartWorkoutAssistant"
+      mc:Ignorable="d" d:DesignWidth="732" WindowHeight="1080" WindowWidth="732"
+      RenderSize="1080, 732"
+      Title="HomePage" Width="732" Height="1080" Background="White">
+
+
+
+    <Grid Background="#FFF4FBED">
+        <TextBlock Text = "Welcome to" Margin = "0,148,0,889"  
+         HorizontalAlignment = "Center" Foreground="#FF312C51" FontSize="36" />
+        <Button x:Name="Login_Button" Cursor="Hand" Content="Login" HorizontalAlignment="Left" Margin="106,866,0,0" VerticalAlignment="Top" Height="86" Width="175" Foreground="White" Click="Button_Click_1" FontSize="36" Background="#FF48426D">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="50"/>
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#FFC47541"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+
+            </Button.Resources>
+            <Button.Effect>
+                <DropShadowEffect Color="#FFD2D0D0" ShadowDepth="10"/>
+            </Button.Effect>
+        </Button>
+
+
+
+
+        <Image x:Name="Exercise" HorizontalAlignment="Left" Height="232" Margin="253,239,0,0" VerticalAlignment="Top" Width="266" Source="/Images/ecercise2.png"/>
+        <TextBlock Text = "Smart Workout Trainer" Margin = "0,500,0,537"  
+            HorizontalAlignment = "Center" Foreground="#FF312C51" FontSize="36" />
+        <TextBlock Text = "Experience real-time posture correction with your everyday workouts and watch yourself improve your workout performance overtime." Margin = "0,553,0,0"  
+            HorizontalAlignment = "Center" Foreground="#FF312C51" FontSize="24" Width="610" TextWrapping="Wrap" VerticalAlignment="Top" TextAlignment="Center"/>
+        <TextBlock HorizontalAlignment="Left" Margin="253,957,0,0" TextWrapping="Wrap" Text="Don't have an account? " VerticalAlignment="Top" Width="179"  FontSize="16" Height="25" Background="#FFF4FBED" />
+        <TextBlock HorizontalAlignment="Left" MouseLeftButtonUp="TextBlock_MouseLeftButtonUp" Margin="432,957,0,0" TextWrapping="Wrap" Text="Sign-up" VerticalAlignment="Top" Width="63"  FontSize="16" Height="25" Background="#FFF4FBED"  TextAlignment="Right" Foreground="#FF00CE2D" TextDecorations="Underline" Cursor="Hand"/>
+        <TextBlock Margin = "196,681,0,356"  
+            HorizontalAlignment = "Left" Foreground="#FF312C51" FontSize="24" ><Run Language="en-ca" Text="Username"/></TextBlock>
+        <TextBox x:Name="text1" HorizontalAlignment="Center" VerticalContentAlignment="Center" Margin="0,712,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="408" Height="40" FontSize="20" TextAlignment="Center" Background="#FFE6E6E6" TextChanged="TextBox_TextChanged" Foreground="#FF918B8B" BorderBrush="#FFE6E6E6" RenderTransformOrigin="0.5,0.5" GotKeyboardFocus="text1_GotKeyboardFocus"/>
+        <TextBlock Margin = "196,758,0,279"  
+            HorizontalAlignment = "Left" Foreground="#FF312C51" FontSize="24" ><Run Language="en-ca" Text="Password"/></TextBlock>
+        <PasswordBox x:Name="text2" HorizontalContentAlignment="Center" HorizontalAlignment="Center" VerticalContentAlignment="Center" VerticalAlignment="Top" Width="408" Height="40" FontSize="20" Background="#FFE6E6E6" Foreground="#FF918B8B" BorderBrush="#FFE6E6E6" RenderTransformOrigin="0.5,0.5" Margin="0,790,0,0" PasswordChar="*" GotKeyboardFocus="text2_GotKeyboardFocus"/>
+        <Button x:Name="btn_LoginFace" Cursor="Hand" Content="Login With Face" HorizontalAlignment="Left" Margin="313,866,0,0" VerticalAlignment="Top" Height="86" Width="327" Foreground="White" FontSize="36" Background="#FF48426D" Click="btn_LoginFace_Click">
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="50"/>
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#FFC47541"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+
+            </Button.Resources>
+            <Button.Effect>
+                <DropShadowEffect Color="#FFD2D0D0" ShadowDepth="10"/>
+            </Button.Effect>
+        </Button>
+
+
+
+    </Grid>
+
+
+
+
+
+
+
+
+
+</Page>

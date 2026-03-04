@@ -1,0 +1,58 @@
+﻿<Page x:Class="SmartWorkoutAssistant.WorkoutSummary"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SmartWorkoutAssistant"
+      mc:Ignorable="d"
+      Title="WorkoutSummary" Width="732" Height="1293">
+
+    <Grid Background="#FFF4FBED" Margin="0,6,0,-6">
+
+        <Viewbox x:Name="vb_skeleton" Stretch="Fill" Width="590" Height="675" Margin="71,294,71,323">
+            <Image Source="{Binding ImageSource}" Stretch="Fill" />
+        </Viewbox>
+
+
+        <TextBlock Margin = "0,0,0,988"  
+            HorizontalAlignment = "Center" Foreground="#FF312C51" FontSize="64" Text="Workout Summary"/>
+        <TextBlock x:Name="textWorkoutName" Margin = "58,125,0,898"  
+            HorizontalAlignment = "Left" Foreground="#FF312C51" FontSize="36" ><Run Language="en-ca"/></TextBlock>
+        <TextBlock x:Name="textWorkoutAccuracy" Margin = "58,199,0,826"  
+            HorizontalAlignment = "Left" Foreground="#FF312C51" FontSize="36" ><Run Language="en-ca"/></TextBlock>
+
+        <!--<local:Circular_ProgressBar_UC x:Name="cpb_uc"
+                                       Margin="237,235,0,0" 
+                                       Visibility="Visible"/>-->
+        <Button x:Name="Back_Button" Click="Back_Button_Click" Content="Home" HorizontalAlignment="Left" Margin="102,1026,0,0" VerticalAlignment="Top" Height="44" Width="148" Foreground="White" FontSize="20" Background="#FF48426D">
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="25"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button x:Name="View_History_Button" Click="View_History_Button_Click" Content="View History" HorizontalAlignment="Left" Margin="470,1026,0,0" VerticalAlignment="Top" Height="44" Width="148" Foreground="White" FontSize="20" Background="#FF48426D">
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="25"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <TextBlock x:Name="tb_neck_spine" HorizontalAlignment="Left" Margin="352,326,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_shoulder" HorizontalAlignment="Left" Margin="374,389,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_shoulder" HorizontalAlignment="Left" Margin="278,396,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_elbow" HorizontalAlignment="Left" Margin="224,453,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_arm" HorizontalAlignment="Left" Margin="188,519,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_hand" HorizontalAlignment="Left" Margin="157,602,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_elbow" HorizontalAlignment="Left" Margin="439,453,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_arm" HorizontalAlignment="Left" Margin="474,519,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_hand" HorizontalAlignment="Left" Margin="504,602,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_spine" HorizontalAlignment="Center" Margin="0,507,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_hip" HorizontalAlignment="Left" Margin="302,594,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_hip" HorizontalAlignment="Left" Margin="370,594,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_thigh" HorizontalAlignment="Left" Margin="403,690,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_thigh" HorizontalAlignment="Left" Margin="270,690,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_left_leg" HorizontalAlignment="Left" Margin="259,842,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+        <TextBlock x:Name="tb_right_leg" HorizontalAlignment="Left" Margin="408,842,0,0" TextWrapping="Wrap" Text="0%" VerticalAlignment="Top"/>
+    </Grid>
+</Page>
